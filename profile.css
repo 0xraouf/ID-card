@@ -1,0 +1,40 @@
+body{
+    margin: 0px;
+    background-image: url(https://media1.giphy.com/media/v1.Y2lkPTc5MGI3NjExdzBqN2V2MDhpb2EzZnljN3Rrd3htcHBpYXZnN2o1bGpvbWIyYXdpNiZlcD12MV9pbnRlcm5hbF9naWZfYnlfaWQmY3Q9Zw/hq7O4BvUNmjLicWaST/giphy.gif);
+    height: 100vh;
+    background-repeat: no-repeat;
+    background-position: center;
+    background-size: cover;
+}
+.card{
+    margin-top: 80px;
+    background-color: #521809;
+    padding: 20px;
+    border-radius: 20px;
+    display: flex;
+    justify-content: center;
+    width: 400px;
+    margin-left: auto;
+    margin-right: auto;
+    border-bottom:solid 5px  ;
+    border-right:solid 5px  ;
+
+
+}
+.image{
+    border-radius: 5px;
+    margin-left: 15px;
+    margin-top: 10px;
+}
+.items{
+    text-align: center;
+    padding-left: 50px;
+    padding-right: 50px;
+    font-family: Cambria, Cochin, Georgia, Times, 'Times New Roman', serif;
+}
+.name{
+    padding-right: 20px;
+}
+.description{
+    padding-right: 20px;
+}
